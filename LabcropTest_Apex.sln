@@ -1,0 +1,29 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "FirstTest", "FirstTest", "{3DA4EE8E-AD91-3919-19CD-173BFD0A5EBF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "labcorp-job-listings-tests", "FirstTest\labcorp-job-listings-tests\labcorp-job-listings-tests.csproj", "{8F92C1D6-4CC0-27BF-970F-CE2390A8588F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8F92C1D6-4CC0-27BF-970F-CE2390A8588F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8F92C1D6-4CC0-27BF-970F-CE2390A8588F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8F92C1D6-4CC0-27BF-970F-CE2390A8588F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8F92C1D6-4CC0-27BF-970F-CE2390A8588F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{8F92C1D6-4CC0-27BF-970F-CE2390A8588F} = {3DA4EE8E-AD91-3919-19CD-173BFD0A5EBF}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {496BC1CA-3722-4BCC-B1EB-9C8509409E40}
+	EndGlobalSection
+EndGlobal

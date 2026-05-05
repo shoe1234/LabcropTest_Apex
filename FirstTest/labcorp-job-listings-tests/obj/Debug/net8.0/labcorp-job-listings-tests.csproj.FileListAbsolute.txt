@@ -1,0 +1,6 @@
+C:\Labcrop\LabcropTest_Apex\FirstTest\labcorp-job-listings-tests\obj\Debug\net8.0\labcorp-job-listings-tests.csproj.AssemblyReference.cache
+C:\Labcrop\LabcropTest_Apex\FirstTest\labcorp-job-listings-tests\obj\Debug\net8.0\labcorp-job-listings-tests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Labcrop\LabcropTest_Apex\FirstTest\labcorp-job-listings-tests\obj\Debug\net8.0\labcorp-job-listings-tests.AssemblyInfoInputs.cache
+C:\Labcrop\LabcropTest_Apex\FirstTest\labcorp-job-listings-tests\obj\Debug\net8.0\labcorp-job-listings-tests.AssemblyInfo.cs
+C:\Labcrop\LabcropTest_Apex\FirstTest\labcorp-job-listings-tests\obj\Debug\net8.0\labcorp-job-listings-tests.csproj.CoreCompileInputs.cache
+C:\Labcrop\LabcropTest_Apex\FirstTest\labcorp-job-listings-tests\obj\Debug\net8.0\labcorp-job-listings-tests.sourcelink.json
